@@ -2,6 +2,12 @@
 
 Axisubs is the flexible and modern subscription billing management system developed for Wordpress Content Management System. It is very similar to normal subscription component but there are a few key differences which you need to keep in mind. Following steps will explain you briefly on how to get started with our Axisubs.
 
+* **[Installation](#installation)**
+* **[Configuration](#configuration)**
+* **[Creating plan](#creating_plan)**
+* **[Frontend Demo](#frontend_demo)**
+
+<a name="installation"></a>
 #### Step 1 Installation
 
 In your Wordpress Dashboard, go to Plugins > Add new as illustrated below. 
@@ -21,6 +27,7 @@ After installing plugin, go to Plugins > Installed Plugins and find the Axisubs 
 Once you activated, the Axisubs will be listed in the Wordpress Dashbord menu as like illustrated image below
 ![axisubs-menu](./wp-axisub/images/axisub_install_05.png)
 
+<a name="configuration"></a>
 #### Step 2 Configuration
 
 Now you are ready to configure the Axisubs. Go to Axisubs > Configuration to configure the basic settings of Axisubs subscription management system.
@@ -30,6 +37,7 @@ On clicking Axisubs > Configuration, you will be redirected to configuration pag
 
 ![configuration](./wp-axisub/images/axisub_config_02.png)
 
+<a name="creating_plan"></a>
 #### Step 3 Creating Plan
 
 With Axisubs subscription management system, you can create 5 types of plan such as Free, Non-recurring, Non-recurring with trial, Recurring, Recurring with trial.
@@ -40,6 +48,7 @@ From Wordpress Dashboard go to Axisubs > Plans and click on **Add new** to creat
 Clicking on **Add new** will redirect you to new plan creating page where your should enter all the fields required for your plan and click save.
 ![newplan](./wp-axisub/images/axisub_plan_02.png)
 
+<a name="frontend_demo"></a>
 #### Display Plan in frontend
 
 Once you created the plan, you can display it using shortcode. Go to Pages > Add new to create new page.
