@@ -37,7 +37,7 @@ On clicking Axisubs > Configuration, you will be redirected to configuration pag
 
 ![configuration](./wp-axisub/images/axisub_config_02.png)
 
-<a name="creating_plan"></a>
+<a name="configuration"></a>
 #### Step 3 Creating Plan
 
 With Axisubs subscription management system, you can create 5 types of plan such as Free, Non-recurring, Non-recurring with trial, Recurring, Recurring with trial.
